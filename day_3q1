@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    float celsius;
+    scanf("%f", &celsius);
+
+    float fahrenheit = (celsius * 9 / 5) + 32;
+
+    // If you want integer output like sample
+    printf("Fahrenheit=%.0f", fahrenheit);
+    
+    // If you want decimal, use: printf("Fahrenheit=%.2f", fahrenheit);
+
+    return 0;
+}
