@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int main() {
+    int n, i;
+    printf("Enter size: ");
+    scanf("%d", &n);
+
+    int nums[100];
+    printf("Enter %d elements: ", n);
+    for (i = 0; i < n; i++) {
+        scanf("%d", &nums[i]);
+    }
+
+    int total = n * (n + 1) / 2; // sum of 0 to n
+    int sum = 0;
+    for (i = 0; i < n; i++) {
+        sum += nums[i];
+    }
+
+    printf("%d", total - sum);
+    return 0;
+}

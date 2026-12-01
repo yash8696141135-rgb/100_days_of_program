@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char date[20];
+    char dd[3], mm[3], yyyy[5];
+    char *months[] = {"Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                      "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
+    int month;
+
+    printf("Enter date (dd/mm/yyyy): ");
+    scanf("%s", date);
+
+    // dd = first 2 chars, mm = chars 3-4, yyyy = chars 6-9
+    dd[0] = date[0]; dd[1] = date[1]; dd[2] = '\0';
+    mm[0] = date[3]; mm[1] = date[4]; mm[2] = '\0';
+    strcpy(yyyy, &date[6]);
+
+    month = (mm[0] - '0') * 10 + (mm[1] - '0');
+
+    printf("%s-%s-%s", dd, months[month - 1], yyyy);
+    return 0;
+}
