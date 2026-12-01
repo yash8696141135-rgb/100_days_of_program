@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 #include <math.h>
 
@@ -18,4 +19,26 @@ int main() {
     // printf("Simple Interest=%.0f, Compound Interest=%.2f", si, ci);
 
     return 0;
+=======
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    float p, r, t;
+    scanf("%f %f %f", &p, &r, &t);
+
+    // Simple Interest = P*R*T / 100
+    float si = (p * r * t) / 100;
+
+    // Compound Interest = P*(1+R/100)^T - P
+    float amount = p * pow((1 + r / 100), t);
+    float ci = amount - p;
+
+    printf("Simple Interest=%.2f, Compound Interest=%.2f", si, ci);
+    
+    // If you want exact output like sample (without decimals for SI)
+    // printf("Simple Interest=%.0f, Compound Interest=%.2f", si, ci);
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

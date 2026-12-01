@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -24,4 +25,32 @@ int main() {
     }
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    int r, c;
+    scanf("%d %d", &r, &c);
+
+    int mat[r][c];
+    for(int i = 0; i < r; i++) {
+        for(int j = 0; j < c; j++) {
+            scanf("%d", &mat[i][j]);
+        }
+    }
+
+    int rowSum[r];
+    for(int i = 0; i < r; i++) {
+        rowSum[i] = 0;
+        for(int j = 0; j < c; j++) {
+            rowSum[i] += mat[i][j];
+        }
+    }
+
+    for(int i = 0; i < r; i++) {
+        printf("%d ", rowSum[i]);
+    }
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

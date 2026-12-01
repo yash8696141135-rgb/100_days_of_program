@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -18,4 +19,26 @@ int main() {
         printf("Not palindrome");
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    int n, original, rev = 0, rem;
+    scanf("%d", &n);
+
+    original = n;
+
+    while(n != 0) {
+        rem = n % 10;
+        rev = rev * 10 + rem;
+        n = n / 10;
+    }
+
+    if(original == rev)
+        printf("Palindrome");
+    else
+        printf("Not palindrome");
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

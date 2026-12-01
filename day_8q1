@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -15,4 +16,23 @@ int main() {
     }
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    char ch;
+    scanf(" %c", &ch);
+
+    if(ch >= 'A' && ch <= 'Z') {
+        printf("Uppercase alphabet");
+    } else if(ch >= 'a' && ch <= 'z') {
+        printf("Lowercase alphabet");
+    } else if(ch >= '0' && ch <= '9') {
+        printf("Digit");
+    } else {
+        printf("Special character");
+    }
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 #include <math.h>
 
@@ -22,4 +23,30 @@ int main() {
     printf("%d", swapped);
 
     return 0;
+=======
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    if(n < 10) {
+        printf("%d", n);
+        return 0;
+    }
+
+    int digits = log10(n);
+    int first = n / pow(10, digits);
+    int last = n % 10;
+
+    int middle = n % (int)pow(10, digits);
+    middle = middle / 10;
+
+    int swapped = last * pow(10, digits) + middle * 10 + first;
+
+    printf("%d", swapped);
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

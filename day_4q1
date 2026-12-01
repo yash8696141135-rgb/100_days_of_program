@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -11,4 +12,19 @@ int main() {
     printf("After swap: %d %d", a, b);
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    int a, b, temp;
+    scanf("%d %d", &a, &b);
+
+    temp = a;
+    a = b;
+    b = temp;
+
+    printf("After swap: %d %d", a, b);
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

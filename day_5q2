@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -11,4 +12,19 @@ int main() {
     printf("%d:%d:%d", hours, minutes, seconds);
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    int totalSeconds;
+    scanf("%d", &totalSeconds);
+
+    int hours = totalSeconds / 3600;
+    int minutes = (totalSeconds % 3600) / 60;
+    int seconds = totalSeconds % 60;
+
+    printf("%d:%d:%d", hours, minutes, seconds);
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

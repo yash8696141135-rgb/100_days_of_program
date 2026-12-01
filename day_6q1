@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -11,4 +12,19 @@ int main() {
     }
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    if(n % 2 == 0) {
+        printf("%d is even", n);
+    } else {
+        printf("%d is odd", n);
+    }
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

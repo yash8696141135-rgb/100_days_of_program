@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -19,4 +20,27 @@ int main() {
         printf("1");
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    int n, rem, product = 1, hasOdd = 0;
+    scanf("%d", &n);
+
+    while(n != 0) {
+        rem = n % 10;
+        if(rem % 2 != 0) {
+            product *= rem;
+            hasOdd = 1;
+        }
+        n = n / 10;
+    }
+
+    if(hasOdd)
+        printf("%d", product);
+    else
+        printf("1");
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

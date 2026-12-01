@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 #include <math.h>
 
@@ -28,4 +29,36 @@ int main() {
         printf("Not Armstrong");
 
     return 0;
+=======
+#include <stdio.h>
+#include <math.h>
+
+int main() {
+    int n, original, rem, digits = 0;
+    double sum = 0;
+    scanf("%d", &n);
+
+    original = n;
+    int temp = n;
+
+    // Count digits
+    while(temp != 0) {
+        digits++;
+        temp /= 10;
+    }
+
+    temp = n;
+    while(temp != 0) {
+        rem = temp % 10;
+        sum += pow(rem, digits);
+        temp /= 10;
+    }
+
+    if((int)sum == original)
+        printf("Armstrong");
+    else
+        printf("Not Armstrong");
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }

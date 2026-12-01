@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <stdio.h>
 
 int main() {
@@ -13,4 +14,21 @@ int main() {
     }
 
     return 0;
+=======
+#include <stdio.h>
+
+int main() {
+    int a, b, c;
+    scanf("%d %d %d", &a, &b, &c);
+
+    if(a == b && b == c) {
+        printf("Equilateral");
+    } else if(a == b || b == c || a == c) {
+        printf("Isosceles");
+    } else {
+        printf("Scalene");
+    }
+
+    return 0;
+>>>>>>> f0d60a3b0e4377732b5293d04d57e087a4afc436
 }
