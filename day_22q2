@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main() {
+    int n;
+    float sum = 0;
+    scanf("%d", &n);
+
+    for(int i = 1; i <= n; i++) {
+        int numerator = 2 * i - 1;
+        int denominator;
+        
+        if(i == 1)
+            denominator = 1;
+        else
+            denominator = 2 * i;
+
+        sum += (float)numerator / denominator;
+    }
+
+    // For i=1: 1/1 = 1
+    // For i=2: 3/4 = 0.75  -> sum = 1.75 (Wait, sample says different)
+    // Let's follow sample pattern: 1, 3/4, 5/6, 7/8, 9/10...
+    // So term 1 is 1/1, term 2 is 3/4, term 3 is 5/6
+
+    printf("Approximate sum: %.1f", sum);
+    
+    return 0;
+}
